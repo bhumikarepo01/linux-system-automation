@@ -1,0 +1,23 @@
+========================
+System Health Report
+Date: Tuesday 23 June 2026 07:29:44 PM IST
+========================
+
+CPU Load:
+top - 19:29:44 up 23:42,  1 user,  load average: 0.23, 0.37, 0.25
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Gi       981Mi       113Mi        10Mi       873Mi       786Mi
+Swap:          2.6Gi       543Mi       2.1Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           197M  2.2M  195M   2% /run
+/dev/sda3        24G   17G  6.3G  73% /
+tmpfs           985M     0  985M   0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+/dev/sda2       512M  6.1M  506M   2% /boot/efi
+Downloads       147G   85G   63G  58% /media/sf_Downloads
+/dev/sr0         51M   51M     0 100% /media/bhumika/VBox_GAs_7.2.4
+tmpfs           197M  112K  197M   1% /run/user/1000
